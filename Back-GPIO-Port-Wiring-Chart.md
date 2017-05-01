@@ -1,5 +1,3 @@
-## Control Box Back-Panel GPIO Wiring Chart ##
-
 This chart contains the wiring information for the connectors on the rear side of the controller box. Connectors are numbered from left to right, and pins are numbered from left to right & top to bottom.
 
 ### JP1 ###
