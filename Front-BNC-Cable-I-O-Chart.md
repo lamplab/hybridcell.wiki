@@ -1,5 +1,3 @@
-## Front-Panel I/O (BNC) Connector Information ##
-
 This chart shows the internal and external connection information for the eight front-panel BNC ports.
 
 | Output Signal | MESA Signal | MESA Pin       | LinuxCNC Module/Pin            | M-Code               |
