@@ -36,7 +36,7 @@ This chart contains the wiring information for the connectors on the rear side o
 | 4                        | Blue/White          | GPO3          | OUTPUT3     | 7I76.TB6.20 | hm2_5i25.0.7i76.0.0.output-03 |                      |                      |
 | 5                        | Green               | GPO4          | OUTPUT4     | 7I76.TB6.21 | hm2_5i25.0.7i76.0.0.output-04 |                      |                      |
 | 6                        | Green/White         | GPO5          | OUTPUT5     | 7I76.TB6.22 | hm2_5i25.0.7i76.0.0.output-05 |                      |                      |
-| 7                        | Orange              | GPO6          | OUTPUT6     | 7I76.TB6.23 | hm2_5i25.0.7i76.0.0.output-06 |                      |                      |
+| 7                        | Orange              | GPO6          | OUTPUT6     | 7I76.TB6.23 | hm2_5i25.0.7i76.0.0.output-06 | Laser Modulation     | <M62\|M63\|M64\|M65> P4 |
 | 8                        | Orange/White        | GND           |             | GND         |                               |                      |                      |
 
 ### JP4 ###
