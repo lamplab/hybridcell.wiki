@@ -1,5 +1,3 @@
-### Laser External Interface Cable Wiring Information ##
-
 | Pin Number | Wire Color   | Pin Description       | Signal Type (Direction Relative to Laser) |
 |------------|--------------|-----------------------|-------------------------------------------|
 | 1          | BLUE         | Interlock 1A          | Contact Closure Input                     |
