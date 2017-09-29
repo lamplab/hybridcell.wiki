@@ -30,9 +30,9 @@ This chart contains the wiring information for the connectors on the rear side o
 
 | Connector Pin (From top) | Internal Wire Color | Output Signal | MESA Signal | MESA Pin    | LinuxCNC Module/Pin           | Device               | MCode                |
 |--------------------------|---------------------|---------------|-------------|-------------|-------------------------------|----------------------|----------------------|
-| 1                        | Brown               | GPO0          | OUTPUT0     | 7I76.TB6.17 | hm2_5i25.0.7i76.0.0.output-00 | Electronic gas valve | <M62\|M63\|M64\|M65> P2 |
-| 2                        | Brown/White         | GPO1          | OUTPUT1     | 7I76.TB6.18 | hm2_5i25.0.7i76.0.0.output-01 | Electronic gas valve | <M62\|M63\|M64\|M65> P3 |
-| 3                        | Blue                | GPO2          | OUTPUT2     | 7I76.TB6.19 | hm2_5i25.0.7i76.0.0.output-02 |                      |                      |
+| 1                        | Brown               | GPO0          | OUTPUT0     | 7I76.TB6.17 | hm2_5i25.0.7i76.0.0.output-00 | Electronic gas valve | <M62\|M63\|M64\|M65> P5 |
+| 2                        | Brown/White         | GPO1          | OUTPUT1     | 7I76.TB6.18 | hm2_5i25.0.7i76.0.0.output-01 | Electronic gas valve | <M62\|M63\|M64\|M65> P6 |
+| 3                        | Blue                | GPO2          | OUTPUT2     | 7I76.TB6.19 | hm2_5i25.0.7i76.0.0.output-02 | Electronic gas valve | <M62\|M63\|M64\|M65> P7 |
 | 4                        | Blue/White          | GPO3          | OUTPUT3     | 7I76.TB6.20 | hm2_5i25.0.7i76.0.0.output-03 |                      |                      |
 | 5                        | Green               | GPO4          | OUTPUT4     | 7I76.TB6.21 | hm2_5i25.0.7i76.0.0.output-04 |                      |                      |
 | 6                        | Green/White         | GPO5          | OUTPUT5     | 7I76.TB6.22 | hm2_5i25.0.7i76.0.0.output-05 |                      |                      |
